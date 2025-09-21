@@ -1,0 +1,23 @@
+name: LightSign
+options:
+  createIntermediateGroups: true
+targets:
+  LightSign:
+    type: application
+    platform: macOS
+    deploymentTarget: "11.0"
+    sources:
+      - path: LightSign
+    settings:
+      PRODUCT_NAME: LightSign
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.lightsign
+      INFOPLIST_FILE: LightSign/Info.plist
+      MARKETING_VERSION: 0.5
+      CURRENT_PROJECT_VERSION: 5
+      ARCHS: "arm64 x86_64"
+      VALID_ARCHS: "arm64 x86_64"
+      EXCLUDED_ARCHS: ""
+      SUPPORTED_PLATFORMS: "macosx"
+      SUPPORTS_X86_64: YES
+      SUPPORTS_MACCATALYST: NO
+      OTHER_LDFLAGS: "-framework Security -framework PDFKit -framework AppKit -framework CoreFoundation -framework Cocoa"
